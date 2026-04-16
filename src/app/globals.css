@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,900;1,9..144,300&family=DM+Mono:wght@400;500&display=swap');
+
+:root {
+  --cream: #F5F0E8;
+  --bark: #2C1A0E;
+  --amber: #D4780A;
+  --sage: #5C7A5A;
+  --terracotta: #C4522A;
+  --sand: #E8DCC8;
+  --muted: #8A7A6A;
+  --white: #FDFAF4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--cream);
+  color: var(--bark);
+  font-family: 'DM Mono', monospace;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Fraunces', serif;
+}
+
+/* Utility classes for design system */
+.shadow-hard {
+  box-shadow: 4px 4px 0 var(--bark);
+}
+
+.shadow-hard-amber {
+  box-shadow: 4px 4px 0 var(--amber);
+}
+
+.shadow-hard-sand {
+  box-shadow: 4px 4px 0 var(--sand);
+}
+
+.shadow-hard-sage {
+  box-shadow: 4px 4px 0 var(--sage);
+}
+
+.shadow-hard-terra {
+  box-shadow: 4px 4px 0 var(--terracotta);
+}
+
+.border-hard {
+  border: 2px solid var(--bark);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--sand);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--muted);
+  border: 1px solid var(--bark);
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Fraunces', serif;
+  }
+  .font-body {
+    font-family: 'DM Mono', monospace;
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
